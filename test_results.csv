@@ -1,0 +1,440 @@
+request_id,request_date,cash_balance,inventory_value,response
+1,2025-04-01,45059.7,4940.3,"Order Confirmation:
+
+Items Ordered:
+1. A4 glossy paper
+   - Quantity: 200 sheets
+   - Price per unit: $0.05
+   - Total price: $10.00
+   - Estimated delivery: 2025-04-05
+
+2. Heavy cardstock (white)
+   - Quantity: 100 sheets
+   - Price per unit: $0.15
+   - Total price: $15.00
+   - Estimated delivery: 2025-04-02
+
+3. Colored paper (assorted colors)
+   - Quantity: 100 sheets
+   - Price per unit: $0.05
+   - Total price: $5.00
+   - Estimated delivery: 2025-04-02
+
+Total Amount: $30.00
+
+Thank you for your order! It will be processed accordingly."
+2,2025-04-02,44984.7,4940.3,"Order Confirmation:
+
+1. **Item**: Colorful Poster Paper
+   - **Quantity Ordered**: 500 sheets
+   - **Unit Price**: $0.05
+   - **Total Price**: $25.00
+   - **Order Date**: 2025-04-02
+   - **Estimated Delivery**: 2025-04-06
+
+2. **Item**: Streamers
+   - **Quantity Ordered**: 300 rolls
+   - **Unit Price**: $0.10
+   - **Total Price**: $30.00
+   - **Order Date**: 2025-04-02
+   - **Estimated Delivery**: 2025-04-06
+
+3. **Item**: Balloons
+   - **Quantity Ordered**: 200
+   - **Unit Price**: $0.10
+   - **Total Price**: $20.00
+   - **Order Date**: 2025-04-02
+   - **Estimated Delivery**: 2025-04-06
+
+**Grand Total**: $75.00
+
+Thank you for your order!"
+3,2025-04-03,44209.7,5440.3,"Order Confirmation:
+
+1. **A4 Paper**:
+   - Quantity: 10,000 sheets
+   - Unit Price: $0.05
+   - Total Price: $500.00
+   - Order Date: 2025-04-03
+   - Estimated Delivery: 2025-04-10
+   - Transaction ID: 28
+
+2. **A3 Paper**:
+   - Quantity: 5,000 sheets
+   - Unit Price: $0.05
+   - Total Price: $250.00
+   - Order Date: 2025-04-03
+   - Estimated Delivery: 2025-04-10
+   - Transaction ID: 28
+
+3. **Printer Paper**:
+   - Quantity: 500 reams
+   - Unit Price: $0.05
+   - Total Price: $25.00
+   - Order Date: 2025-04-03
+   - Estimated Delivery: 2025-04-07
+   - Transaction ID: 30
+
+All items are confirmed and will be delivered as scheduled."
+4,2025-04-04,44209.7,5440.3,"Current inventory levels show that we have 0 sheets of high-quality recycled cardstock and 0 sheets of A4 size printer paper. Both items are not found in the inventory, thus reordering is needed. The estimated delivery date for the order of 500 sheets of high-quality recycled cardstock and 250 sheets of A4 size printer paper would be April 8, 2025."
+5,2025-04-05,44119.7,5440.3,"Order Confirmation:
+
+1. **Item:** Cardstock in various colors  
+   **Quantity:** 300 sheets  
+   **Unit Price:** $0.15  
+   **Total Price:** $45.00  
+   **Order Date:** 2025-04-05  
+   **Estimated Delivery:** 2025-04-09  
+
+2. **Item:** 8.5""x11"" Colored Paper  
+   **Quantity:** 500 sheets  
+   **Unit Price:** $0.05  
+   **Total Price:** $25.00  
+   **Order Date:** 2025-04-05  
+   **Estimated Delivery:** 2025-04-09  
+
+3. **Item:** Decorative Washi Tape  
+   **Quantity:** 200 rolls  
+   **Unit Price:** $0.10  
+   **Total Price:** $20.00  
+   **Order Date:** 2025-04-05  
+   **Estimated Delivery:** 2025-04-09  
+
+**Total Amount:** $90.00  
+
+Thank you for your order! It will be delivered by April 9, 2025."
+6,2025-04-06,44049.7,5440.3,"Order Confirmation:
+
+1. Item: Cardstock
+   Quantity: 200 sheets
+   Unit Price: $0.15
+   Total Price: $30.00
+   Order Date: 2025-04-06
+   Estimated Delivery: 2025-04-10
+
+2. Item: White Printer Paper
+   Quantity: 300 sheets
+   Unit Price: $0.05
+   Total Price: $15.00
+   Order Date: 2025-04-06
+   Estimated Delivery: 2025-04-10
+
+3. Item: Colorful Construction Paper
+   Quantity: 500 sheets
+   Unit Price: $0.05
+   Total Price: $25.00
+   Order Date: 2025-04-06
+   Estimated Delivery: 2025-04-10
+
+Total Order Amount: $70.00"
+7,2025-04-07,44049.7,5440.3,"Current Inventory Levels:
+- Glossy A4 Paper: 587 sheets available
+- Matte A3 Paper: Out of stock
+- Heavyweight Cardstock: Out of stock
+- Poster Boards (24"" x 36""): Out of stock
+
+Reordering is NOT needed for Glossy A4 Paper, but since Matte A3 Paper, Heavyweight Cardstock, and Poster Boards are not found in inventory, we will need to place orders for them. 
+
+The delivery date for the orders placed today (April 7, 2025) will be April 11, 2025.
+
+In summary:
+- Glossy A4 Paper is sufficient.
+- Orders for Matte A3 Paper, Heavyweight Cardstock, and Poster Boards will be delivered on April 11, 2025."
+8,2025-04-08,44049.7,5440.3,"Inventory Status for Customer Request:
+
+1. **A4 glossy paper**:
+   - Current Inventory: **587 sheets**
+   - Reordering Needed: **No**
+   - Delivery Date if ordered: **April 15, 2025**
+
+2. **A4 matte paper**:
+   - Current Inventory: **Not found**
+   - Reordering Needed: **No** (Not in inventory)
+   - Delivery Date if ordered: **April 12, 2025**
+
+3. **A5 colored paper**:
+   - Current Inventory: **Not found**
+   - Reordering Needed: **No** (Not in inventory)
+   - Delivery Date if ordered: **April 12, 2025**
+
+4. **A4 recycled paper**:
+   - Current Inventory: **0 sheets**
+   - Reordering Needed: **No** (Not in inventory)
+   - Delivery Date if ordered: **April 15, 2025**
+
+
+**Summary:**
+- For A4 glossy paper, you can place an order which can be delivered by April 15, 2025.
+- A4 matte paper and A5 colored paper are not available in inventory, and thus you can't order them.
+- A4 recycled paper is fully out of stock (0 available), and can be ordered for delivery by April 15, 2025."
+9,2025-04-09,44049.7,5440.3,"Current inventory levels for the requested paper supplies:
+
+1. **A4 White Printer Paper**: 0 sheets available (No reordering needed). Delivery date if reordered: April 10, 2025.
+2. **A3 Glossy Paper**: 587 sheets available (No reordering needed). Delivery date if reordered: April 13, 2025.
+3. **100% Recycled Kraft Paper Envelopes**: 0 packets available (No reordering needed). Delivery date if reordered: April 10, 2025.
+
+Based on the current inventory:
+- The A4 white printer paper and 100% recycled kraft paper envelopes need to be reordered to meet the requirement of 200 sheets and 50 packets, respectively. They can be delivered by April 10, 2025.
+- The A3 glossy paper is already available and can be provided as requested."
+10,2025-04-10,44049.7,5440.3,"Order Confirmation:
+
+1. **Item Name:** High-Quality Glossy Paper  
+   - **Quantity Ordered:** 500 sheets  
+   - **Unit Price:** $0.05  
+   - **Total Price:** $25.00  
+   - **Transaction ID:** 0  
+   - **Order Date:** 2025-04-10  
+   - **Estimated Delivery:** 2025-04-14  
+
+2. **Item Name:** Sturdy Cardstock  
+   - **Quantity Ordered:** 300 sheets  
+   - **Unit Price:** $0.15  
+   - **Total Price:** $45.00  
+   - **Transaction ID:** 0  
+   - **Order Date:** 2025-04-10  
+   - **Estimated Delivery:** 2025-04-14  
+
+**Total Order Value:** $70.00"
+11,2025-04-11,44009.7,5440.3,"Order Confirmation:
+
+1. **Item**: A3 glossy paper
+   - **Quantity Ordered**: 500 sheets
+   - **Unit Price**: $0.05
+   - **Total Price**: $25.00
+   - **Order Date**: 2025-04-11
+   - **Estimated Delivery**: 2025-04-15
+   - **Transaction ID**: 0
+
+2. **Item**: A4 matte paper
+   - **Quantity Ordered**: 300 sheets
+   - **Unit Price**: $0.05
+   - **Total Price**: $15.00
+   - **Order Date**: 2025-04-11
+   - **Estimated Delivery**: 2025-04-15
+   - **Transaction ID**: 41
+
+Total Order Amount: $40.00
+
+Thank you for your order!"
+12,2025-04-12,43949.7,5440.3,"Order Confirmation:
+
+1. **Item:** Colorful Cardstock
+   - Quantity Ordered: 200 sheets
+   - Unit Price: $0.15
+   - Total Price: $30.00
+   - Order Date: 2025-04-12
+   - Estimated Delivery: 2025-04-16
+
+2. **Item:** Standard Printer Paper
+   - Quantity Ordered: 500 sheets
+   - Unit Price: $0.05
+   - Total Price: $25.00
+   - Order Date: 2025-04-12
+   - Estimated Delivery: 2025-04-16
+
+3. **Item:** Paper Napkins
+   - Quantity Ordered: 100 sheets
+   - Unit Price: $0.05
+   - Total Price: $5.00
+   - Order Date: 2025-04-12
+   - Estimated Delivery: 2025-04-13
+
+**Total Cost of the Order:** $60.00"
+13,2025-04-13,43894.7,5440.3,"Order Confirmation: 
+
+1. A4 Printing Paper:
+   - Quantity: 500 sheets
+   - Unit Price: $0.05
+   - Total Price: $25.00
+   - Order Date: 2025-04-13
+   - Estimated Delivery: 2025-04-17
+   - Transaction ID: 42
+
+2. Cardstock:
+   - Quantity: 200 sheets
+   - Unit Price: $0.15
+   - Total Price: $30.00
+   - Order Date: 2025-04-13
+   - Estimated Delivery: 2025-04-17
+   - Transaction ID: 44
+
+Total Amount: $55.00"
+14,2025-04-14,43469.7,5515.3,"Order Confirmation:
+
+1. **Item:** Poster Paper (Various Colors)  
+   - **Transaction ID:** 46  
+   - **Quantity:** 2000 sheets  
+   - **Unit Price:** $0.05  
+   - **Total Price:** $100.00  
+   - **Order Date:** 2025-04-14  
+   - **Estimated Delivery:** 2025-04-21  
+
+2. **Item:** A4 Paper  
+   - **Transaction ID:** 48  
+   - **Quantity:** 5000 sheets  
+   - **Unit Price:** $0.05  
+   - **Total Price:** $250.00  
+   - **Order Date:** 2025-04-14  
+   - **Estimated Delivery:** 2025-04-21  
+
+3. **Item:** Cardstock  
+   - **Transaction ID:** 49  
+   - **Quantity:** 500 sheets  
+   - **Unit Price:** $0.15  
+   - **Total Price:** $75.00  
+   - **Order Date:** 2025-04-14  
+   - **Estimated Delivery:** 2025-04-18  
+
+**Total Order Value:** $425.00"
+15,2025-04-15,43469.7,5515.3,"Here is the inventory information based on your request for paper supplies:
+
+- **A4 White Paper**: Current Stock - 0 sheets
+  - Reordering needed
+  - Estimated delivery date for reordering is April 22, 2025.
+
+- **A3 Colored Paper (Assorted Colors)**: Current Stock - 788 sheets
+  - Reordering not needed as we have sufficient stock.
+
+- **Cardboard for Signage**: Current Stock - 0 reams
+  - Reordering needed
+  - Estimated delivery date for reordering is April 19, 2025.
+
+### Summary:
+- You can order 5,000 sheets of A3 colored paper immediately, as it's available in stock.
+- Reordering is needed for A4 white paper and cardboard, with delivery expected by April 22 and April 19, respectively.
+- Please let me know how you'd like to proceed with your order!"
+16,2025-04-16,43469.7,5515.3,"Inventory Check Results:
+
+1. **A4 Printer Paper:**
+   - Current Stock: 500 sheets
+   - Status: Sufficient stock; no reordering needed.
+
+2. **Colorful Construction Paper:**
+   - Current Stock: 0 sheets
+   - Status: **Low stock** - Reordering is needed. However, the item is not found in the inventory.
+   - Estimated Delivery Date: April 17, 2025.
+
+3. **Poster Board:**
+   - Current Stock: 0 sheets
+   - Status: **Low stock** - Reordering is needed. However, the item is not found in the inventory.
+   - Estimated Delivery Date: April 20, 2025.
+
+### Conclusion:
+- For the order of 500 sheets of A4 printer paper, the supply is available.
+- Colorful construction paper and poster board are not available in inventory; therefore, they cannot be supplied. The reorder request could not be processed for these items due to them not being found in the inventory."
+17,2025-04-17,43119.7,5515.3,"Order Confirmation:  
+Order Date: 2025-04-17  
+Delivered By: 2025-04-21 (A4 White Paper, A3 Colored Paper, Paper Plates, Paper Cups) 
+Delivered By: 2025-04-24 (Table Napkins)  
+
+Order Details:  
+1. **A4 White Printer Paper**  
+   - Quantity: 1000 Sheets  
+   - Unit Price: $0.05  
+   - Total Price: $50.00  
+   - Estimated Delivery: 2025-04-21  
+
+2. **A3 Colored Paper (Assorted)**  
+   - Quantity: 500 Sheets  
+   - Unit Price: $0.05  
+   - Total Price: $25.00  
+   - Estimated Delivery: 2025-04-21  
+
+3. **Table Napkins (White)**  
+   - Quantity: 2000 Napkins  
+   - Unit Price: $0.10  
+   - Total Price: $200.00  
+   - Estimated Delivery: 2025-04-24  
+
+4. **Paper Plates (Biodegradable)**  
+   - Quantity: 500 Plates  
+   - Unit Price: $0.05  
+   - Total Price: $25.00  
+   - Estimated Delivery: 2025-04-21  
+
+5. **Paper Cups (Biodegradable)**  
+   - Quantity: 1000 Cups  
+   - Unit Price: $0.05  
+   - Total Price: $50.00  
+   - Estimated Delivery: 2025-04-21  
+
+**Total Order Price: $350.00**"
+18,2025-04-18,43119.7,5515.3,"Order Confirmation:
+
+Items Ordered:
+1. High-Quality White Cardstock
+   - Quantity: 500 sheets
+   - Unit Price: $0.15
+   - Total Price: $75.00
+   - Transaction ID: 54
+
+2. Colored Paper in Assorted Colors
+   - Quantity: 200 sheets
+   - Unit Price: $0.05
+   - Total Price: $10.00
+   - Transaction ID: 59
+
+3. Standard Printing Paper
+   - Quantity: 1000 sheets
+   - Unit Price: $0.05
+   - Total Price: $50.00
+   - Transaction ID: 54
+
+Order Date: April 18, 2025
+Estimated Delivery: April 22, 2025
+
+Total Order Cost: $135.00"
+19,2025-04-19,43119.7,5515.3,"Dear Customer,
+
+Thank you for your order request for the upcoming exhibition. Here is the current inventory and delivery information for the requested paper supplies:
+
+- **A4 Glossy Paper**: 
+  - Current Stock: 587 sheets
+  - Reorder Needed: Yes 
+  - Estimated Delivery Date: April 26, 2025
+
+- **A3 Matte Paper**: 
+  - Current Stock: 0 sheets
+  - Reorder Needed: Yes 
+  - Estimated Delivery Date: April 23, 2025
+
+- **Cardstock in Assorted Colors**: 
+  - Current Stock: 0 sheets
+  - Reorder Needed: Yes 
+  - Estimated Delivery Date: April 26, 2025
+
+Please note that two of the items are currently out of stock and will need to be reordered. The estimated delivery dates for the reordered items are outlined above.
+
+If you would like to proceed with placing the order, please confirm your approval.
+
+Thank you! 
+
+Best regards,
+Munder Difflin Paper Company"
+20,2025-04-20,43119.7,5515.3,"Order Confirmation:
+
+1. **Item:** Flyers  
+   **Quantity:** 5,000  
+   **Unit Price:** $0.10  
+   **Total Price:** $500.00  
+   **Order Date:** 2025-04-20  
+   **Transaction ID:** 64  
+   **Estimated Delivery:** 2025-04-27  
+
+2. **Item:** Posters  
+   **Quantity:** 2,000  
+   **Unit Price:** $0.10  
+   **Total Price:** $200.00  
+   **Order Date:** 2025-04-20  
+   **Transaction ID:** 66  
+   **Estimated Delivery:** 2025-04-27  
+
+3. **Item:** Tickets  
+   **Quantity:** 10,000  
+   **Unit Price:** $0.10  
+   **Total Price:** $1000.00  
+   **Order Date:** 2025-04-20  
+   **Transaction ID:** 65  
+   **Estimated Delivery:** 2025-04-27  
+
+All items have been successfully ordered and will be delivered by April 27, 2025."

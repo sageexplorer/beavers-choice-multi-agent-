@@ -1,0 +1,62 @@
+graph TB
+    %% Nodes
+    User[Customer Request]
+    Orchestrator[Orchestrator Agent]
+    InventoryAgent[Inventory Agent]
+    QuotingAgent[Quoting Agent]
+    OrderAgent[Order Agent]
+    Database[(Database)]
+    Response[Response to Customer]
+
+    %% Connections
+    User -->|Request| Orchestrator
+    Orchestrator -->|Inventory Query| InventoryAgent
+    Orchestrator -->|Quote Request| QuotingAgent
+    Orchestrator -->|Order Processing| OrderAgent
+    
+    %% Database Connections
+    InventoryAgent <-->|Check Inventory| Database
+    InventoryAgent <-->|Check Reorder Needed| Database
+    QuotingAgent <-->|Check Past Quotes| Database
+    QuotingAgent <-->|Check Inventory| Database
+    QuotingAgent <-->|Calculate Discounts| Database
+    OrderAgent <-->|Create Transactions| Database
+    OrderAgent <-->|Check Inventory| Database
+    OrderAgent <-->|Generate Reports| Database
+    
+    %% Response Flow
+    InventoryAgent -->|Inventory Info| Orchestrator
+    QuotingAgent -->|Quote Details| Orchestrator
+    OrderAgent -->|Order Status| Orchestrator
+    Orchestrator -->|Final Response| Response
+
+    %% Agent Tool Relationships
+    subgraph "Inventory Agent Tools"
+        IT1[check_inventory]
+        IT2[get_available_inventory]
+        IT3[check_supplier_delivery]
+        IT4[check_reorder_needed]
+    end
+
+    subgraph "Quoting Agent Tools"
+        QT1[retrieve_past_quotes]
+        QT2[check_current_balance]
+        QT3[calculate_bulk_discount]
+    end
+
+    subgraph "Order Agent Tools"
+        OT1[create_sales_transaction]
+        OT2[create_stock_order]
+        OT3[generate_report]
+    end
+
+    %% Styling
+    classDef agent fill:#f96,stroke:#333,stroke-width:2px;
+    classDef database fill:#6c9,stroke:#333,stroke-width:2px;
+    classDef user fill:#9cf,stroke:#333,stroke-width:2px;
+    classDef tool fill:#fcf,stroke:#333,stroke-width:1px;
+
+    class Orchestrator,InventoryAgent,QuotingAgent,OrderAgent agent;
+    class Database database;
+    class User,Response user;
+    class IT1,IT2,IT3,IT4,QT1,QT2,QT3,OT1,OT2,OT3 tool;
